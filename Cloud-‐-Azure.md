@@ -1,0 +1,1 @@
+1. Explain about Managed Identities?
