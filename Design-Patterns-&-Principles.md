@@ -1,0 +1,1 @@
+1. Explain Liskov Substitution Principle (LSP) with an real time example in context of your projects?
