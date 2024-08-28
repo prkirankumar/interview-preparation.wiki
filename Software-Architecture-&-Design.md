@@ -2,3 +2,4 @@
 2. Draw solution architecture diagram for an ecommerce application
 3. What are your day to day activities as a technical/solution architect?
 4. Draw current project architecture?
+5. Explain C4 Model?
