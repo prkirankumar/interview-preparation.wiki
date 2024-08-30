@@ -1,9 +1,43 @@
 Section1:
 
-1) Normalization and denormlization.
-2) 1st2nd3rd normal form, 
-3)unique Key,primary key, char, varchar, nchar, DDL, DML, DCL,TCL,DQL
-4) clustered Index vs noncluster indexes
+### 1) Normalization and denormlization.
+
+**Normalization:** Normalization is a process of database design that includes organizing and restructuring data in a way to reduce data redundancy, dependency, duplication, and inconsistency.
+
+**Denormalization** Denormalization is the process opposite of normalization. Denormalization optimizes the performance of the database infrastructure in situations when read operations are more important than write operations
+
+
+### 2) 1st, 2nd, 3rd Normal Form 
+
+**1st NF:** If atomicity of the table is 1. Here, atomicity states that a single cell cannot hold multiple values. It must hold only a single-valued attribute. eg: Salary column cannot hold salary as well as month
+
+**2nd NF:** The second Normal Form applies to relations with composite keys, that is, relations with a primary key composed of two or more attributes. eg: **Table1:** Student No, Course No, Course Amount has to split into Two Tables: **Student Table:** Student No, Course No **Course Table:** Course No,Course Amount
+
+**3rd NF:** Third normal form, if there is no transitive dependency for non-prime attributes as well as it is in the second normal form. eg: STUDENT (STUD_NO, STUD_NAME, STUD_PHONE, STUD_STATE, STUD_AGE) 
+STATE_COUNTRY (STATE, COUNTRY)
+
+
+### 3)Keys
+**unique Key primary key differences**
+A primary key cannot have any NULL values, while a unique key can have one NULL value. 
+
+**char and varchar difference**
+char fixed length,  varchar variable length. eg: char a(10) = "hello" Length of char is 10 where as varcaher is 5.
+
+##### DDL: CREATE, ALTER TABLE, DROP, TRUNCATE, and ADD COLUMN
+##### DML: UPDATE, DELETE, and INSERT
+##### DCL: GRANT and REVOKE
+##### TCL: COMMIT, SET TRANSACTION, ROLLBACK, and SAVEPOINT
+##### DQL: SELECT
+
+### 4) Difference between drop,truncate, delete
+
+TRUNCATE removes all the record from the table at once, whereas the DROP command removes the table or databases and as well as the structure, delete removes data
+
+
+### 4) clustered Index vs noncluster indexes
+NON  cluster like a index of book, no change in order of storing the data, unique key is non-cluster
+ 
 5) FUNCTION, Stored proc, triggers, CTE, Transactions, Views, Temp Table, Table var
 6) Joins, subQuery,corelated query,
 7) Unioun, Unioun All, WIldcard opertor, INTERSECT, Except
