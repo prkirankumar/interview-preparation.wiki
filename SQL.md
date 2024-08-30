@@ -35,7 +35,7 @@ Section1:
 ````````````No transactions````````````
 
 27) Common SQL Command
-```````````**# DDL: CREATE, ALTER TABLE, DROP, TRUNCATE, and ADD COLUMN**```````````
+```````````#  DDL: CREATE, ALTER TABLE, DROP, TRUNCATE, and ADD COLUMN**```````````
 ```````````**# DML: UPDATE, DELETE, and INSERT**```````````
 ```````````**# DCL: GRANT and REVOKE**```````````
 ```````````**# TCL: COMMIT, SET TRANSACTION, ROLLBACK, and SAVEPOINT**```````````
