@@ -47,7 +47,7 @@ Local variables can be accessed only inside the function in which they were decl
 
 27) Drop, delete truncate differences?
 28) How to find the nth highest value in a column of a table?
-### Using the OFFSET clause.
+#### Using the OFFSET clause.
 ***
 
 ``SELECT * FROM table_name
