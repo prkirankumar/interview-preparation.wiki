@@ -50,10 +50,10 @@ Local variables can be accessed only inside the function in which they were decl
 #### Using the OFFSET clause.
 ***
 
-``SELECT * FROM table_name
-``ORDER BY column_name DESC
-``LIMIT 1
-``OFFSET 5;
+```SELECT * FROM table_name```
+``ORDER BY column_name DESC``
+``LIMIT 1``
+``OFFSET 5;``
 ***
 
 
