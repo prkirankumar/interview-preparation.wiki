@@ -1,3 +1,7 @@
 1. Explain microservices boundaries - core principles (Cohesion, Single Responsibility & Loose Coupling)
 2. Explain methods of decomposition of monolithic application to microservices (decomposition by business capabilities vs decomposition by domain/subdomain) 
 3. Explain strangler fig pattern of microservices migration
+4. Explain micro-frontends architecture pattern in microservices
+5. Explain difference between Api gateway & load balancer
+6. Explain event driven vs request response model in microservices
+7. Explain use cases for event driven architecture and request response model in microservices
