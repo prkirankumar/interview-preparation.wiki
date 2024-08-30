@@ -35,7 +35,7 @@ char fixed length,  varchar variable length. eg: char a(10) = "hello" Length of 
 TRUNCATE removes all the record from the table at once, whereas the DROP command removes the table or databases and as well as the structure, delete removes data
 
 
-### 4) clustered Index vs noncluster indexes
+### 5a) clustered Index vs noncluster indexes
 NON  cluster like a index of book, no change in order of storing the data, unique key is non-cluster
  
 5) FUNCTION, Stored proc, triggers, CTE, Transactions, Views, Temp Table, Table var
