@@ -4,3 +4,4 @@
 4. Draw current project architecture?
 5. Explain C4 Model?
 6. Explain about different types of open sources licenses. what are all the factors you consider while choosing a open source framework/library/package?
+7. What is Well Architected Framework?
