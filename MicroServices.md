@@ -5,3 +5,4 @@
 5. Explain difference between Api gateway & load balancer
 6. Explain event driven vs request response model in microservices
 7. Explain use cases for event driven architecture and request response model in microservices
+8. Explain the following two event delivery patterns event streaming & pub/sub
