@@ -45,6 +45,8 @@ Section1:
 
 Local variables can be accessed only inside the function in which they were declared. Instead, global variables, being declared outside any function, are stored in fixed memory structures and can be used throughout the entire program.
 
+27) Drop, delete truncate differences?
+
 
 
 
