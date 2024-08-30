@@ -55,6 +55,42 @@ Local variables can be accessed only inside the function in which they were decl
 ``LIMIT 1``
 ``OFFSET 5;``
 ***
+29) How to optimise a stored Procedure?
+
+Create indexes and use sql profiler to find out the query performance. Based on that create the indexes on the columns that are used in joins.
+
+30) Why CTEs?
+
+Before CTEs, my complex queries were becoming monsters – nested subqueries everywhere!   Common Table Expressions in SQL  have been a game-changer, allowing me to break down those beasts into smaller, more manageable pieces.
+
+But there's more!  Here's the real kicker:
+
+In a recent study published by Scopus, one of the largest bibliographic databases for academic literature, researchers highlighted the significance of efficient data retrieval and management practices. This resonates with my belief that mastering Common Table Expressions in SQL is key to unlocking the full potential of database technologies.
+
+31) So, what exactly are CTEs? 
+
+Think of them as temporary named result sets you can define within your main SQL query.  These virtual tables store intermediate results, making it easier to reference them throughout your code.  Multiple CTEs can even be chained together for seriously complex tasks!
+
+Ready to boost your SQL skills?  Watch this latest video of mine on common table expression in sql where I'll break down how to use CTEs in different scenarios. 
+
+Also Comment and tell 
+
+32) What are your biggest challenges with complex SQL queries?
+Have you tried using CTEs before
+
+33) What is SQL Performance Tuning?
+
+[PERFORMANCE TUNING SQL](https://mode.com/sql-tutorial/sql-performance-tuning)
+
+34)  How to select random rows from a table?
+
+**USING RAND()**
+
+`SELECT * FROM table_name
+ORDER BY RAND()
+LIMIT 5;`
+
+
 
 
 
