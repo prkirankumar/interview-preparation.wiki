@@ -2,7 +2,7 @@ Section1:
 
 1) Normalization and denormlization.
 2) 1st2nd3rd normal form, 
-3)unique Key,primary key, char, varchar, nchar, DDL, DML
+3)unique Key,primary key, char, varchar, nchar, DDL, DML, DCL,TCL,DQL
 4) clustered Index vs noncluster indexes
 5) FUNCTION, Stored proc, triggers, CTE, Transactions, Views, Temp Table, Table var
 6) Joins, subQuery,corelated query,
@@ -15,6 +15,7 @@ Section1:
 13) Drop vs Truncate
 24) Nested Triggers
 25)COALESCE() & ISNULL()? 
+25) Delete Cascade Function
 26) Stored Procedure vs functions
 # **````````````Stored procedures:````````````**
 ````````````Stored procedures are used to perform tranaactions. ````````````
@@ -32,6 +33,13 @@ Section1:
 ````````````Functions cannot perform all database operations in it. Only select is allowed.````````````
 ````````````Functions do not provide exception handling.````````````
 ````````````No transactions````````````
+
+27) Common SQL Command
+```````````**# DDL: CREATE, ALTER TABLE, DROP, TRUNCATE, and ADD COLUMN**```````````
+```````````**# DML: UPDATE, DELETE, and INSERT**```````````
+```````````**# DCL: GRANT and REVOKE**```````````
+```````````**# TCL: COMMIT, SET TRANSACTION, ROLLBACK, and SAVEPOINT**```````````
+```````````**# DQL: – SELECT**```````````
 
 
 
