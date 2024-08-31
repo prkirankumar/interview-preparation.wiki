@@ -7,8 +7,8 @@
 7. Explain use cases for event driven architecture and request response model in microservices
 8. Explain the following two event delivery patterns event streaming & pub/sub
 9. What problem does the saga pattern solve in microservices?
-10.Explain the CQRS pattern and its benefits in microservices.
-11.What problem does the event sourcing pattern solve in microservices?
+10. Explain the CQRS pattern and its benefits in microservices.
+11. What problem does the event sourcing pattern solve in microservices?
 12. Explain blue/green deployment in microservices
 13. What is observability in microservices and how it is different from monitoring?
-14.Explain three pillars of observability.
+14. Explain three pillars of observability.
