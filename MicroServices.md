@@ -8,4 +8,5 @@
 8. Explain the following two event delivery patterns event streaming & pub/sub
 9. What problem does the saga pattern solve in microservices?
 10.Explain the CQRS pattern and its benefits in microservices.
-11. What problem does the event sourcing pattern solve in microservices?
+11.What problem does the event sourcing pattern solve in microservices?
+12. Explain blue/green deployment in microservices
