@@ -1,7 +1,8 @@
 ## SQL 
 1. Use EXISTS instead of IN, when you have large number of result records
 
-   Eg: SELECT * FROM employees WHERE employee_id IN
+   Eg: 
+       SELECT * FROM employees WHERE employee_id IN
        (SELECT employee_id FROM timesheets WHERE work_date >= DATEADD (day,-,GETDATE()))
       
        in the above statement the subquery generates a list of employee_ids
