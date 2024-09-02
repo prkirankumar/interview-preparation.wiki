@@ -124,6 +124,9 @@ Have you tried using CTEs before
 ORDER BY RAND()
 LIMIT 5;`
 
+35) Explain SQL Query Order of Execution?
+
+![](https://cdn.sisense.com/wp-content/uploads/image-1-order-blog.png)
 
 
 
