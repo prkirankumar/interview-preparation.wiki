@@ -113,6 +113,14 @@ Also Comment and tell
 Have you tried using CTEs before
 
 33) What is SQL Performance Tuning?
+ 
+a) using Indexes
+b) use unioun all instead union
+c) use select instead of select *
+d) minimum use of distinct
+e) dont use != or <> instead use joins
+f) use limit or top
+g) avoid multiple joins
 
 [PERFORMANCE TUNING SQL](https://mode.com/sql-tutorial/sql-performance-tuning)
 
