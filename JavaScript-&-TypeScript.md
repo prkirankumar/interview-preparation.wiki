@@ -1,1 +1,1 @@
-1.
+1. Explain call, apply & bind method in java script
