@@ -21,6 +21,13 @@ STATE_COUNTRY (STATE, COUNTRY)
 **unique Key primary key differences**
 A primary key cannot have any NULL values, while a unique key can have one NULL value. 
 
+Unique Key : Will have unique values can have one null value
+Primary Key : Unique Key + Not Null
+Check: Check for some condition like age> 30
+not null: not null
+Foreign key: refrencial integirty
+default: default value
+
 **char and varchar difference**
 char fixed length,  varchar variable length. eg: char a(10) = "hello" Length of char is 10 where as varcaher is 5.
 
