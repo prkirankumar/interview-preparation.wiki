@@ -56,6 +56,13 @@ NON  cluster like a index of book, no change in order of storing the data, uniqu
 13) Drop vs Truncate
 24) Nested Triggers
 25)COALESCE() & ISNULL()? 
+
+COALESCE() function returns the first non-null value in a list. <br />
+Because ISNULL is a function, it is evaluated only once. As described above, the input values for the COALESCE expression can be evaluated multiple times. COALESCE basically translates to CASE expression and ISNULL is a built-in implemented in the database engine.
+
+
+
+
 25) Delete Cascade Function
 26) Stored Procedure vs functions
 # **````````````Stored procedures:````````````**
