@@ -19,6 +19,7 @@
           collections.
       * It allows you to seperate concerns. Generally, you will find that complex business logid is applied on the write model, while the read model is 
         usually quite simple.
+      * You can improve your data security by ensuring that only the relevant command API.
 
     
 11. What problem does the event sourcing pattern solve in microservices?
