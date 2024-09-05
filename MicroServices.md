@@ -23,6 +23,15 @@
 
     
 11. What problem does the event sourcing pattern solve in microservices?
+
+    - Benefits of Event Sourcing
+      * The event store basically contains a complete auditable log. In other words, all the state changes that were applied to the object or entity, 
+        instead of just storing the later or current state.
+      * The state of an object, usually the aggregate, can be recreated by replaying the event store.
+      * It improves write performance, since all events are simply appended to the event store. In other words, we neverdo any updated or delete 
+        operation on the event store.
+      * In case of failure, the event store can be used to resotre the read database.
+
 12. Explain blue/green deployment in microservices
 13. What is observability in microservices and how it is different from monitoring?
 14. Explain three pillars of observability.
