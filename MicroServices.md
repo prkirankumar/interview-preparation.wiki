@@ -8,6 +8,19 @@
 8. Explain the following two event delivery patterns event streaming & pub/sub
 9. What problem does the saga pattern solve in microservices?
 10. Explain the CQRS pattern and its benefits in microservices.
+
+    - Need of CQRS
+      * Data is often more frequently queried than altered or vise versa.
+      * It allows you to scale the commamnd and query APIs independently from each other.
+      * This could result in fewer lock contentions, which is generally as a result of executing command and query operations on the same model
+      * It also allows you to optimise your reads and write data schemas where the schema of the read side can be optimised for queries, while the schema 
+        on the write or command side, can be optimized for writes or updates.
+      Eg: If you store a materialzied view of your data in the read database, your query API won't have to do any complex joins between tables or 
+          collections.
+      * It allows you to seperate concerns. Generally, you will find that complex business logid is applied on the write model, while the read model is 
+        usually quite simple.
+
+    
 11. What problem does the event sourcing pattern solve in microservices?
 12. Explain blue/green deployment in microservices
 13. What is observability in microservices and how it is different from monitoring?
