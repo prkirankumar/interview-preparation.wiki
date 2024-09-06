@@ -21,7 +21,12 @@
         usually quite simple.
       * You can improve your data security by ensuring that only the relevant command API.
 
-    
+    - Command
+      * A Command, is a combination of expressed intent. In other words it describes an action that you want to be performed. It also contains the 
+        information that is required to undertake the desired action.
+        Commands are always named awith a verb in the imperative mood.
+      Eg:  NewPostCommand, LikePostCommand, AddCommentCommand
+
 11. What problem does the event sourcing pattern solve in microservices?
 
     - Benefits of Event Sourcing
