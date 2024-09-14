@@ -72,7 +72,7 @@ WITH CTE AS
 #### Row_NUMBER() will give unique number even if there is a tie like 1 2 3 4 5 <br />
 #### Dense_Rank() will rank but it will not skip rank if there is a tie like 1 2 3 3 4
  
-
+### 8. How to Check if a User/record Exists Among Billions of records in efficient way?
 
 
 
