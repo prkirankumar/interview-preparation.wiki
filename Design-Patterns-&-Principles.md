@@ -9,3 +9,5 @@
 
 4. Explain the difference among design patterns, architecture patterns and architectural style.
 5. Explain the three different categories of GOF design patterns.
+
+6. Why Singleton pattern is called Anti-pattern?
